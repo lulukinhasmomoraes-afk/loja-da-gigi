@@ -1,0 +1,33 @@
+import { test } from 'node:test';
+import { strict as assert } from 'node:assert';
+import { readFileSync } from 'node:fs';
+import { DatabaseSync } from 'node:sqlite';
+
+function database() {
+  const db = new DatabaseSync(':memory:');
+  db.exec(readFileSync(new URL('../migrations/0001_catalog.sql', import.meta.url), 'utf8'));
+  return db;
+}
+
+test('os 30 produtos iniciais estão em rascunho e as vendas estão desativadas', () => {
+  const db = database();
+  assert.equal(db.prepare('SELECT count(*) AS total FROM products').get().total, 30);
+  assert.equal(db.prepare('SELECT count(*) AS total FROM public_products').get().total, 0);
+  assert.equal(db.prepare('SELECT sales_enabled FROM store_settings').get().sales_enabled, 0);
+  db.close();
+});
+
+test('a vitrine exige todas as validações e preço, inclusive após alterações', () => {
+  const db = database();
+  db.exec("UPDATE products SET published = 1, price_cents = 2000 WHERE id = 'cubo-infinito'");
+  assert.equal(db.prepare('SELECT count(*) AS total FROM public_products').get().total, 0);
+  db.exec(`UPDATE product_validation SET model_found = 1, commercial_license_verified = 1,
+    compatibility_verified = 1, sliced = 1, test_printed = 1, safety_verified = 1,
+    cost_confirmed = 1, price_approved = 1 WHERE product_id = 'cubo-infinito'`);
+  const row = db.prepare('SELECT * FROM public_products').get();
+  assert.equal(row.id, 'cubo-infinito');
+  assert.deepEqual(Object.keys(row), ['id', 'name', 'category_id', 'short_description', 'price_cents']);
+  db.exec("UPDATE product_validation SET commercial_license_verified = 0 WHERE product_id = 'cubo-infinito'");
+  assert.equal(db.prepare('SELECT count(*) AS total FROM public_products').get().total, 0);
+  db.close();
+});
