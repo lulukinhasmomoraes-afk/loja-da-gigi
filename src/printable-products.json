@@ -1,0 +1,5 @@
+[
+  {"id":"cubo-sensorial","name":"Cubo sensorial com coração","category_id":"sensoriais","image":"/images/modelos/cubo.webp","model":"/modelos/cubo-sensorial.stl"},
+  {"id":"porta-canetas-flor","name":"Porta-canetas flor","category_id":"organizacao","image":"/images/modelos/porta.webp","model":"/modelos/porta-canetas-flor.stl"},
+  {"id":"organizador-quatro","name":"Organizador de quatro espaços","category_id":"organizacao","image":"/images/modelos/organizador.webp","model":"/modelos/organizador.stl"}
+]

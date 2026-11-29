@@ -1,5 +1,12 @@
 # Catálogo em preparação
 
+## Novas pesquisas — ainda fora da vitrine
+
+- [Print-in-place Turtle Keychain, de JPS Designs](https://www.printables.com/model/607733-print-in-place-turtle-keychain) — a página indexada informa CC BY-SA 4.0 e uso comercial. O modelo tem partes móveis e precisa de confirmação de dimensões, ajuste de fatiamento na A1 Mini e impressão de teste. Consultado em 29 de novembro de 2026.
+- [Avocado Clicky Fidget Toy, de Patrick Blom](https://www.printables.com/model/1500210-avocado-clicky-fidget-toy) — a página indexada informa CC BY-SA 4.0 e uso comercial; requer um interruptor mecânico separado e montagem. Confirmar dimensões, custos e compatibilidade na A1 Mini. Consultado em 29 de novembro de 2026.
+
+São candidatos, sem autorização de publicação comercial ou dados de produção confirmados. Acesso, licença atual, direitos de imagens e requisitos aplicáveis devem ser confirmados antes da aprovação.
+
 ## Protótipos originais da Loja da Gigi
 
 - [Cubo sensorial com relevo fixo](modelos/cubo-sensorial/README.md) — peça de teste, diferente dos cubos articulados e da ilustração conceitual.
