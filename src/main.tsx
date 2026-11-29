@@ -16,8 +16,6 @@ const modelCandidates: Record<string, string> = {
   'clicker-individual': 'https://www.printables.com/model/1045067-fidget-clicker-easy-to-print',
   'cubo-articulado': 'https://www.printables.com/model/1248321-gear-cube-fidget-no-screws',
   'cabos-mesa': 'https://www.printables.com/model/428802-desk-cable-organizer',
-  'celular-dobravel': 'https://www.printables.com/model/942149-adjustable-phone-stand-print-in-place',
-  'celular-mesa': 'https://www.printables.com/model/563505-simple-phone-standhanger',
   'porta-canetas': 'https://www.printables.com/model/428754-dog-paw-pen-holder',
   'estrela-expansivel': 'https://www.printables.com/model/1710577-fidget-starfree-to-sell',
 };
@@ -25,12 +23,10 @@ const modelImages: Record<string, { src: string; author: string }> = {
   'clicker-individual': { src: '/images/clicker-modelo.webp', author: 'M4trix' },
   'cubo-articulado': { src: '/images/cubo-modelo.webp', author: 'tree' },
   'cabos-mesa': { src: '/images/cabos-modelo.webp', author: 'NsN' },
-  'celular-dobravel': { src: '/images/dobravel-modelo.webp', author: 'Purplecraft' },
-  'celular-mesa': { src: '/images/mesa-modelo.webp', author: 'TheLordDizzy' },
   'porta-canetas': { src: '/images/canetas-modelo.webp', author: 'Adam L' },
   'estrela-expansivel': { src: '/images/estrela-modelo.webp', author: 'Oliver’s3Dprints' },
 };
-const conceptImages = new Set(["clicker-duplo", "clicker-quatro", "roda-cliques", "cubo-infinito", "estrela-articulada", "manta-flexivel", "anel-giratorio", "engrenagem", "espiral", "patinha-lacre", "chaveiro-celular", "chaveiro-cabos", "chaveiro-nome", "porta-fichas", "enrolador", "macaco-bananas", "saches", "fechador", "suporte-controle", "acessorios-gamer", "modular", "pequenos-acessorios", "porta-joias"]);
+const conceptImages = new Set(["celular-dobravel", "celular-mesa", "clicker-duplo", "clicker-quatro", "roda-cliques", "cubo-infinito", "estrela-articulada", "manta-flexivel", "anel-giratorio", "engrenagem", "espiral", "patinha-lacre", "chaveiro-celular", "chaveiro-cabos", "chaveiro-nome", "porta-fichas", "enrolador", "macaco-bananas", "saches", "fechador", "suporte-controle", "acessorios-gamer", "modular", "pequenos-acessorios", "porta-joias"]);
 function readLocal<T>(key: string, fallback: T): T {
   try { const value = localStorage.getItem(key); return value ? JSON.parse(value) as T : fallback; } catch { return fallback; }
 }
