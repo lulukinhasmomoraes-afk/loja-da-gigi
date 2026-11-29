@@ -6,6 +6,7 @@ import { DatabaseSync } from 'node:sqlite';
 function database() {
   const db = new DatabaseSync(':memory:');
   db.exec(readFileSync(new URL('../migrations/0001_catalog.sql', import.meta.url), 'utf8'));
+  db.exec(readFileSync(new URL('../migrations/0002_model_candidate.sql', import.meta.url), 'utf8'));
   return db;
 }
 
@@ -14,6 +15,8 @@ test('os 30 produtos iniciais estão em rascunho e as vendas estão desativadas'
   assert.equal(db.prepare('SELECT count(*) AS total FROM products').get().total, 30);
   assert.equal(db.prepare('SELECT count(*) AS total FROM public_products').get().total, 0);
   assert.equal(db.prepare('SELECT sales_enabled FROM store_settings').get().sales_enabled, 0);
+  assert.equal(db.prepare('SELECT count(*) AS total FROM print_models').get().total, 4);
+  assert.equal(db.prepare("SELECT commercial_license_verified FROM product_validation WHERE product_id = 'roda-cliques'").get().commercial_license_verified, 0);
   db.close();
 });
 

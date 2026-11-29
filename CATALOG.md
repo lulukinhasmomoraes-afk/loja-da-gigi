@@ -5,3 +5,17 @@ Os 30 produtos representam ideias comerciais. Todos começam em rascunho, sem pr
 A visão `public_products` expõe apenas os campos públicos e exige que cada etapa de validação esteja marcada, o produto esteja publicado e não esteja arquivado, e o preço exista. A ativação de vendas é uma configuração separada que começa desativada. Ainda não existe API ou checkout que utilize esta estrutura, portanto a visão não é uma proteção completa para pedidos futuros.
 
 Modelos, licença, atribuição, imagens, dimensões, fatiamento, impressão de teste e segurança ainda precisam de pesquisa e confirmação. A certificação aplicável deve ser verificada antes da comercialização dos produtos destinados a crianças.
+
+## Candidato para roda sensorial de cliques
+
+- Modelo **clicker wheel fidget toy|quick print| free to sell**, de Bananar, na [MakerWorld](https://makerworld.com/en/models/754558-clicker-wheel-fidget-toy-quick-print-free-to-sell).
+- Um [índice independente](https://3dgo.app/models/makerworld/754558) informa CC0 e descreve o modelo como gratuito para venda. Consultado em 29 de novembro de 2026.
+- A página original retornou erro na consulta automatizada. A licença, os arquivos, direitos de imagem, dimensões e compatibilidade com a A1 Mini permanecem sem confirmação direta. Não há preço, fatiamento, teste físico ou aprovação de segurança. O item permanece em rascunho e não está autorizado para venda.
+
+## Candidatos da Printables
+
+Os resultados indexados das próprias páginas informam licença CC BY-SA 4.0 com uso comercial e exigência de atribuição. A abertura direta das páginas falhou nesta consulta. Licença atual, direitos das imagens, dimensões, cores, compatibilidade com a A1 Mini Combo, custo e segurança precisam ser confirmados antes da aprovação. A impressão anunciada por outro autor ou para outra impressora não comprova o perfil da A1 Mini.
+
+- Clicker individual — [Fidget Clicker - Easy To Print!, de M4trix](https://www.printables.com/model/1045067-fidget-clicker-easy-to-print). O autor descreve impressão em peça única e peso inferior a 6 g, sem confirmação de fatiamento da loja.
+- Cubo sensorial — [Gear Cube Fidget (No Screws), de tree](https://www.printables.com/model/1248321-gear-cube-fidget-no-screws).
+- Organizador de cabos — [Desk cable organizer, de NsN](https://www.printables.com/model/428802-desk-cable-organizer). A escolha das peças e acessórios permanece pendente.
