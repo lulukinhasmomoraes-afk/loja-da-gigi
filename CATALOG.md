@@ -1,5 +1,12 @@
 # Catálogo em preparação
 
+## Vitrine de demonstração em 30 de novembro de 2026
+
+- [Tartaruguinha articulada, de JPS Designs](https://www.printables.com/model/607733-print-in-place-turtle-keychain/files) — CC BY-SA 4.0. STL obtido da fonte original e medido em aproximadamente 22,2 × 34,7 × 10 mm. O criador indica peça articulada impressa de uma vez. O funcionamento, segurança e fatiamento no perfil da A1 Mini não foram verificados pela loja.
+- [Estrela sensorial, de Oliver’s3Dprints](https://www.printables.com/model/1710577-fidget-starfree-to-sell/files) — CC BY-SA 4.0. Arquivo 3MF obtido da fonte original; as geometrias observadas ocupam aproximadamente 101 × 101 × 20 mm. Falta verificar disposição, purga, fatiamento na A1 Mini e teste de movimento.
+
+Ambas as fotografias de referência vêm das respectivas páginas dos criadores, com atribuição e link de licença na interface. A conversão de imagem para WebP foi feita para a demonstração. Estas peças estão sem preço e não estão disponíveis para compra real.
+
 ## Novas pesquisas — ainda fora da vitrine
 
 - [Print-in-place Turtle Keychain, de JPS Designs](https://www.printables.com/model/607733-print-in-place-turtle-keychain) — a página indexada informa CC BY-SA 4.0 e uso comercial. O modelo tem partes móveis e precisa de confirmação de dimensões, ajuste de fatiamento na A1 Mini e impressão de teste. Consultado em 29 de novembro de 2026.

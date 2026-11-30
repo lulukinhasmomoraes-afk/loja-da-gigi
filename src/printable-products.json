@@ -1,5 +1,26 @@
 [
-  {"id":"cubo-sensorial","name":"Cubo sensorial com coração","category_id":"sensoriais","image":"/images/modelos/cubo.webp","model":"/modelos/cubo-sensorial.stl"},
-  {"id":"porta-canetas-flor","name":"Porta-canetas flor","category_id":"organizacao","image":"/images/modelos/porta.webp","model":"/modelos/porta-canetas-flor.stl"},
-  {"id":"organizador-quatro","name":"Organizador de quatro espaços","category_id":"organizacao","image":"/images/modelos/organizador.webp","model":"/modelos/organizador.stl"}
+  {
+    "id": "tartaruga-jps",
+    "name": "Chaveiro tartaruguinha articulada",
+    "category_id": "chaveiros",
+    "image": "/images/modelos/tartaruga.webp",
+    "model": "https://www.printables.com/model/607733-print-in-place-turtle-keychain/files",
+    "author": "JPS Designs",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://www.printables.com/model/607733-print-in-place-turtle-keychain",
+    "note": "Arquivo 22,2 × 34,7 × 10 mm. Peças móveis e argola precisam de teste."
+  },
+  {
+    "id": "estrela-oliver",
+    "name": "Estrela sensorial expansível",
+    "category_id": "sensoriais",
+    "image": "/images/modelos/estrela.webp",
+    "model": "https://www.printables.com/model/1710577-fidget-starfree-to-sell/files",
+    "author": "Oliver’s3Dprints",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://www.printables.com/model/1710577-fidget-starfree-to-sell",
+    "note": "Conjunto de até 101 × 101 × 20 mm. Movimento e encaixe precisam de teste."
+  }
 ]
