@@ -47,3 +47,7 @@ Os resultados indexados das próprias páginas informam licença CC BY-SA 4.0 co
 - Estrela — [Fidget star, de Oliver’s3Dprints](https://www.printables.com/model/1710577-fidget-starfree-to-sell).
 
 As fotografias exibidas na demonstração para esses candidatos foram obtidas das respectivas páginas da Printables em 29 de novembro de 2026, convertidas para WebP e creditadas na interface. A licença identificada é CC BY-SA 4.0. Os [termos da Printables](https://www.prusa3d.com/page/printables-com-terms-of-service_231249/) incluem imagens relacionadas entre os documentos disponibilizados sob a licença selecionada pelo autor. As fotos são referências dos modelos e não comprovam que a Loja da Gigi já os produziu ou validou. O cubo é identificado pela página como remix, cuja cadeia de atribuição deve ser verificada antes de qualquer comercialização.
+
+## Preços provisórios para teste com família e amigos
+
+A pedido do proprietário, a tartaruguinha foi precificada em R$ 10,90 e a estrela em R$ 19,90. São estimativas baseadas respectivamente em 10 g e 40 g por peça, uma hora de impressão por unidade, PLA a R$ 80/kg, energia estimada de 100 W a R$ 1/kWh, manutenção de R$ 0,50/h, falhas de 10%, embalagem de R$ 1,50 e margem de 70%. Os pesos e tempos não foram medidos ou fatiados; purga, suportes e acessórios podem mudar o custo. Confirmar por impressão e rever preços antes de tratar a margem como comprovada. As imagens são dos modelos originais; as peças da loja ainda precisam de teste físico.
