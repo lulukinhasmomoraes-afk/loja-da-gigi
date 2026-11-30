@@ -1,3 +1,5 @@
+import { handleAdmin } from './admin.mjs';
+
 const jsonHeaders = {
   'content-type': 'application/json; charset=utf-8',
   'cache-control': 'no-store',
@@ -8,6 +10,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(request);
+    if (url.pathname.startsWith('/api/admin/')) return handleAdmin(request, env);
     if (request.method !== 'GET') return new Response(null, { status: 405, headers: { allow: 'GET' } });
     if (url.pathname !== '/api/products') return Response.json({ error: 'Não encontrado.' }, { status: 404, headers: jsonHeaders });
     if (!env.DB) return Response.json({ error: 'Catálogo indisponível.' }, { status: 503, headers: jsonHeaders });
