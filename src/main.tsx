@@ -47,6 +47,8 @@ function App() {
       return exists ? current.map(item => item.id === product.id && item.color === color && item.name === personalized ? { ...item, quantity: item.quantity + 1 } : item) : [...current, { id: product.id, color, name: personalized, quantity: 1 }];
     });
     setFeedback(`${product.name} foi adicionado ao carrinho de demonstração.`);
+    setView('cart');
+    window.scrollTo(0, 0);
   }
   const visible = storeProducts.filter(product => (!category || product.category_id === category) && product.name.toLocaleLowerCase('pt-BR').includes(query.trim().toLocaleLowerCase('pt-BR')) && (view !== 'favorites' || favorites.includes(product.id)));
   return <>

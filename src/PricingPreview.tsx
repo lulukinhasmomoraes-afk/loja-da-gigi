@@ -58,7 +58,7 @@ export default function PricingPreview({ onBack }: { onBack: () => void }) {
       <label>Nome da criação<input value={name} maxLength={120} placeholder="Ex.: Gatinho porta-recados" onChange={event => setName(event.target.value)} /></label>
       <label>Peso da peça (gramas)<input type="number" inputMode="decimal" min="0.001" max="10000" step="any" value={weight} placeholder="Ex.: 25" onChange={event => setWeight(event.target.value)} /></label>
       <div className="simple-price" aria-live="polite"><span>Preço sugerido</span><strong>{suggested === null ? 'R$ —' : money(suggested)}</strong><small>Uma estimativa para um adulto conferir.</small></div>
-      <button className="primary" type="button" disabled>Enviar para aprovação</button>
+      <button className="primary" type="button" disabled>Adicionar à loja</button>
       <p className="setup-note">Prévia: o envio de foto e o cadastro ainda estão sendo preparados. Nada será publicado por este botão.</p>
     </div>
     <details className="pricing-assumptions"><summary>Como o preço é estimado?</summary><p>Por enquanto, usamos PLA a R$ 80/kg, uma hora de impressão por peça, potência média de 100 W, energia a R$ 1/kWh, manutenção de R$ 0,50 por hora, reserva de 10% para falhas, embalagem de R$ 1,50 e margem de 70%. O peso informado é apenas o da peça: suportes, purga, acessórios e tempo real podem alterar o custo. Um adulto precisa conferir esses dados antes da venda.</p></details>
